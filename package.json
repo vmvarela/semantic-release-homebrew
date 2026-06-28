@@ -1,0 +1,30 @@
+{
+  "name": "@vmvarela/semantic-release-homebrew",
+  "version": "0.0.0-development",
+  "description": "semantic-release plugin for updating Homebrew formulae in a tap repo",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": { "node": ">=24.0.0" },
+  "dependencies": {
+    "@vmvarela/semantic-release-shared": "file:../semantic-release-shared"
+  },
+  "peerDependencies": {
+    "semantic-release": "^24.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@vmvarela/eslint-config": "file:../eslint-config",
+    "@vmvarela/tsconfig": "file:../tsconfig",
+    "semantic-release": "^24.0.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  },
+  "publishConfig": { "access": "public" }
+}
